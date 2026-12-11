@@ -44,6 +44,17 @@ Versions before 4.0 predate this rule — every change was breaking, because the
 importer compared the version string for exact equality. They are listed with a
 `.0` minor for consistency.
 
+## 4.10
+
+`knownBlockKind` gained `trailer`, and `knownDivisionKind` gained `colophon`,
+both for the Bodleian First Folio (fread/fread-issues#739). A `trailer` is a
+closing title set at the end of what it closes: FINIS at a play's end, or
+"Finis Actus primus" after an act. The name is TEI's own for exactly this,
+which is why the drama vocabulary took it rather than a coined one. A
+`colophon` is the printer's closing statement of who printed the book, where
+and when, which the Folio sets after *Cymbeline*. The parser emits both, and
+an older file never holds either.
+
 ## 4.9
 
 The plain-text projection lists each block's **sentence anchors**, on a
