@@ -166,7 +166,7 @@ put Huckleberry Finn's subtitle "(Tom Sawyer's Comrade)" in the byline. A
 it is that chapter's (`#141`).
 
 Three kinds in one bump rather than three bumps, per the minting rule
-(workspace memory `feedback_minting_a_content_kind`). The table's other
+(workspace skill `fread-mint-content-kind`). The table's other
 targets — footnote, sidenote, caption, imprint, transcriber-note — are still
 on inert seed rows and join the enumeration when their rows are verified.
 
